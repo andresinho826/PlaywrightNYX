@@ -1,0 +1,50 @@
+# Archivos de dependencias y cachés
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Archivos de entorno
+.env
+.env.local
+.env.test
+.env.*.local
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de Playwright
+/test-results/
+/playwright-report/
+/playwright/.cache/
+/coverage/
+/blob-report/
+/trace/
+
+# Archivos de TypeScript
+*.tsbuildinfo
+*.js
+*.js.map
+
+# Archivos de VSCode u otros editores
+.vscode/
+.idea/
+*.swp
+
+# Archivos de k6 (si se usan)
+k6-output/
+*.json
+*.csv
+
+# Archivos temporales del sistema o SO
+*.log
+*.tmp
+*.temp
+
+# Archivos de Docker (si usas contenedores para tests)
+docker-compose.override.yml
